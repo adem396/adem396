@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Adem 👋
 
-<!--
-**adem396/adem396** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student at ISIMA (Mahdia, Tunisia).
+I build small projects to learn: web apps, C programs and open-source tinkering.
 
-Here are some ideas to get you started:
+## What I work with
+- **Python**: Flask, web apps
+- **JavaScript / HTML / CSS**: websites
+- **C**: university exercises and projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [flaskblog_project](https://github.com/adem396/flaskblog_project): blog with accounts, admin announcements and a shared calendar
+- [weather_web](https://github.com/adem396/weather_web): weather app
+- [indico](https://github.com/adem396/indico): customized fork of CERN's event system
+
+## Currently
+Learning [problem solving, Flask, SQL].
+
+Languages: Arabic, English, French
